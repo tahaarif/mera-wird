@@ -1,0 +1,29 @@
+# secrets and keys: never commit
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa*
+id_ed25519*
+secrets*
+credentials*
+.dev.vars
+
+# personal data exported from the app (the Backup box in Settings)
+*backup*.json
+*backup*.txt
+backups/
+
+# tooling and junk
+node_modules/
+.wrangler/
+.netlify/
+.vercel/
+.DS_Store
+Thumbs.db
+*.log
+*.zip

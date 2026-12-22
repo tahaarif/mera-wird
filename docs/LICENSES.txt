@@ -1,0 +1,9 @@
+Mera Wird: third-party material bundled in this app
+
+Quran text, transliteration and Urdu/English translations: the "quran-json" package by Risan Bagja Pradana
+(https://github.com/risan/quran-json), CC BY 4.0. Uthmani text from The Noble Qur'an Encyclopedia (quranenc.com);
+Urdu translation as provided in that package.
+
+Fonts (SIL Open Font License 1.1), via the Fontsource packages:
+  Amiri (Khaled Hosny)
+  Noto Nastaliq Urdu (Google / Noto Project)
