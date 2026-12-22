@@ -2,6 +2,7 @@
   "name": "Mera Wird · میرا ورد",
   "short_name": "Mera Wird",
   "description": "A simple daily counter for recitation. Works offline.",
+  "id": "/mera-wird/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

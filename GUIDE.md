@@ -28,12 +28,17 @@ Install before counting. The browser copy and the installed copy keep separate c
 - The green bar fills up to the daily target (111 by default, change it by tapping "/ 111").
 - The flame number is how many days in a row the target was reached.
 - The stopwatch is hidden by default. Turn it on in Settings (gear icon), "Show stopwatch".
-- For a daily reminder, set an alarm in the phone's Clock app. A web app cannot ring by itself.
+- The first time it opens it asks for your name, then allows notifications. Tap the bell to set two reminder times. If the day's goal is not finished, it reminds you at those times.
+- Notifications from a web app can be delayed or skipped while the app is closed. For a reminder that always rings, tap the bell, then "Add to phone calendar", and open the file it saves.
+- On iPhone, notifications only work after the app is added to the Home Screen.
 
 ## 4. Keeping data safe
 Settings has a Backup box. Copy the text and keep it somewhere safe, for example send it to yourself in a chat. To restore on a new phone, paste it in and tap Restore. Do not clear the browser's site data for this site.
 
-## 5. Updating
+## 5. Updating and reinstalling
+Opening the same link again, or installing it again, updates the same app. It does not make a second copy, and your counts stay. Deleting the icon on an iPhone deletes its saved counts, so copy the Backup text first.
+
+To publish a change:
 Change the files, then in `docs/sw.js` change the cache name (for example `mera-wird-v3` to `mera-wird-v4`) and commit. GitHub Pages republishes automatically. Phones pick up the new version the next time the app is opened with internet, and show it the time after.
 
 ## 6. What is inside

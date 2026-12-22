@@ -27,7 +27,23 @@
       updated: 'App updated. Close it and open it again to see the changes.', nothing: 'Nothing to show. Open Settings to turn items back on.',
       days: 'days', day: 'day', streakChip: function (n) { return n + (n === 1 ? '-day streak' : '-day streak'); },
       choose: 'Choose your language', saved: 'Saved on this phone', back: 'Back', how: 'How?', showWatch: 'Show stopwatch',
-      installShort: 'Install the app to keep your count safe', installTitle: 'Install the app'
+      installShort: 'Install the app to keep your count safe', installTitle: 'Install the app',
+      salam: 'Assalamu alaikum', yourName: 'Your name', nameAsk: 'What is your name?', nameWhy: 'The app will use it to greet you. It stays on this phone.',
+      cont: 'Continue', nameLbl: 'Your name',
+      noGoals: 'Choose a surah or dhikr below to begin.', allDone: 'All your goals are done today. MashaAllah!',
+      goalsDone: function (d, n) { return d + ' of ' + n + ' goals done today'; },
+      reached2: function (n) { return n + ', today\u2019s target reached. MashaAllah!'; },
+      remTitle: 'Reminders', remOn: 'Remind me twice a day', remFirst: 'First reminder', remSecond: 'Second reminder',
+      remExplain: 'If today\u2019s goal is not finished, the app reminds you at these two times. Your goals are the items you have been reading in the last two weeks. Set each goal with the number button on its page.',
+      remAllow: 'Allow notifications', remGranted: 'Notifications are allowed.', remTest: 'Send a test',
+      remDenied: 'Notifications are blocked. Open your phone\u2019s Settings, find this app or browser, and allow notifications.',
+      remNeedInstall: 'On iPhone, notifications work only after you add the app to the Home Screen. Do that first, then open it from the icon.',
+      remNoSupport: 'This browser cannot show notifications.',
+      remHonest: 'Phones can delay or skip notifications while the app is closed. For a reminder that always rings, add it to your phone\u2019s calendar.',
+      remCal: 'Add to phone calendar', remCalDone: 'File saved. Open it to add the reminders.',
+      remBanner: 'Turn on reminders to check your goal twice a day', remBannerBtn: 'Turn on', remTestBody: 'This is a test. Reminders are working.',
+      remStill: 'still to do today', remMore: 'more', remAllDone: 'all your goals are done today. MashaAllah!', remAsk: 'have you done your wird today?',
+      calTitle: 'My Daily Wird: check your goal', reminders: 'Reminders'
     },
     ur: {
       appName: 'میرا ورد', today: 'آج', reached: 'آج کا ہدف پورا ہوا', tap: 'گنیں', undo: 'ایک کم', reset: 'صفر',
@@ -47,7 +63,23 @@
       updated: 'ایپ اپ ڈیٹ ہو گئی۔ اسے بند کر کے دوبارہ کھولیں۔', nothing: 'کچھ نہیں دکھانے کو۔ ترتیبات کھول کر چیزیں دوبارہ آن کریں۔',
       days: 'دن', day: 'دن', streakChip: function (n) { return n + ' دن مسلسل'; },
       choose: 'اپنی زبان چنیں', saved: 'اس فون پر محفوظ', back: 'پیچھے', how: 'کیسے؟', showWatch: 'گھڑی دکھائیں',
-      installShort: 'گنتی محفوظ رکھنے کے لیے ایپ انسٹال کر لیں', installTitle: 'ایپ انسٹال کریں'
+      installShort: 'گنتی محفوظ رکھنے کے لیے ایپ انسٹال کر لیں', installTitle: 'ایپ انسٹال کریں',
+      salam: 'السلام علیکم', yourName: 'آپ کا نام', nameAsk: 'آپ کا نام کیا ہے؟', nameWhy: 'ایپ آپ کو نام سے مخاطب کرے گی۔ یہ صرف اسی فون پر رہتا ہے۔',
+      cont: 'آگے چلیں', nameLbl: 'آپ کا نام',
+      noGoals: 'شروع کرنے کے لیے نیچے سے کوئی سورت یا ذکر چنیں۔', allDone: 'آج کے تمام اہداف مکمل ہو گئے۔ ماشاءاللہ!',
+      goalsDone: function (d, n) { return 'آج ' + n + ' میں سے ' + d + ' اہداف مکمل'; },
+      reached2: function (n) { return n + '، آج کا ہدف پورا ہو گیا۔ ماشاءاللہ!'; },
+      remTitle: 'یاد دہانی', remOn: 'دن میں دو بار یاد دلائیں', remFirst: 'پہلی یاد دہانی', remSecond: 'دوسری یاد دہانی',
+      remExplain: 'اگر آج کا ہدف پورا نہ ہوا ہو تو ایپ ان دو وقتوں پر یاد دلائے گی۔ آپ کے اہداف وہ ہیں جو آپ نے پچھلے دو ہفتوں میں پڑھے ہیں۔ ہر ہدف اس کے صفحے پر نمبر والے بٹن سے مقرر کریں۔',
+      remAllow: 'اطلاعات کی اجازت دیں', remGranted: 'اطلاعات کی اجازت مل چکی ہے۔', remTest: 'آزمائشی اطلاع بھیجیں',
+      remDenied: 'اطلاعات بند ہیں۔ فون کی ترتیبات (Settings) میں اس ایپ یا براؤزر کو ڈھونڈ کر اطلاعات کی اجازت دیں۔',
+      remNeedInstall: 'آئی فون پر اطلاعات صرف اس کے بعد چلتی ہیں جب ایپ ہوم اسکرین پر شامل ہو۔ پہلے یہ کریں، پھر آئیکن سے کھولیں۔',
+      remNoSupport: 'یہ براؤزر اطلاعات نہیں دکھا سکتا۔',
+      remHonest: 'ایپ بند ہو تو فون اطلاع میں دیر کر سکتا ہے یا اسے چھوڑ سکتا ہے۔ ہر حال میں بجنے والی یاد دہانی کے لیے اسے فون کے کیلنڈر میں شامل کریں۔',
+      remCal: 'فون کے کیلنڈر میں شامل کریں', remCalDone: 'فائل محفوظ ہو گئی۔ یاد دہانیاں شامل کرنے کے لیے اسے کھولیں۔',
+      remBanner: 'دن میں دو بار ہدف کی یاد دہانی کے لیے اطلاعات آن کریں', remBannerBtn: 'آن کریں', remTestBody: 'یہ آزمائش ہے۔ یاد دہانی چل رہی ہے۔',
+      remStill: 'آج باقی ہے', remMore: 'مزید', remAllDone: 'آج کے تمام اہداف مکمل ہو گئے۔ ماشاءاللہ!', remAsk: 'کیا آج آپ نے اپنا ورد کر لیا؟',
+      calTitle: 'میرا ورد: اپنا ہدف دیکھیں', reminders: 'یاد دہانی'
     }
   };
 
@@ -80,7 +112,8 @@
   var ICON = {
     back: '<path d="M15 5l-7 7 7 7"/>', gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
     trophy: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
-    check: '<path d="M5 13l4 4L19 7"/>'
+    check: '<path d="M5 13l4 4L19 7"/>',
+    bell: '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/>'
   };
   var FLAME = '<path d="M12 2c1 3.5 4.5 5.5 4.5 10a4.5 4.5 0 0 1-9 0c0-1.7.7-3 1.6-4C9.6 9 11 9 11 7c0-1.8.3-3.4 1-5z"/>';
 
@@ -88,7 +121,7 @@
   var S = null, storageOK = true;
   function pad(n) { return n < 10 ? '0' + n : '' + n; }
   function dayKey(d) { d = d || new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
-  function blank() { return { v: 1, lang: null, hidden: {}, targets: {}, days: {}, timers: {}, rounds: [], custom: [], dismissInstall: false, showWatch: false, t: 0 }; }
+  function blank() { return { v: 1, lang: null, name: '', rem: { on: true, t: ['13:00', '20:00'] }, dismissRem: false, hidden: {}, targets: {}, days: {}, timers: {}, rounds: [], custom: [], dismissInstall: false, showWatch: false, t: 0 }; }
   function norm(x) {
     var b = blank();
     if (!x || typeof x !== 'object') return b;
@@ -96,7 +129,12 @@
     ['hidden', 'targets', 'days', 'timers'].forEach(function (k) { if (x[k] && typeof x[k] === 'object' && !Array.isArray(x[k])) b[k] = x[k]; });
     b.rounds = Array.isArray(x.rounds) ? x.rounds.filter(function (r) { return r && typeof r.ms === 'number' && r.id; }).slice(-300) : [];
     b.custom = Array.isArray(x.custom) ? x.custom.filter(function (c) { return c && c.id && typeof c.name === 'string'; }) : [];
-    b.dismissInstall = !!x.dismissInstall; b.showWatch = !!x.showWatch;
+    b.dismissInstall = !!x.dismissInstall; b.showWatch = !!x.showWatch; b.dismissRem = !!x.dismissRem;
+    b.name = typeof x.name === 'string' ? x.name.replace(/\s+/g, ' ').trim().slice(0, 40) : '';
+    if (x.rem && typeof x.rem === 'object') {
+      b.rem.on = x.rem.on !== false;
+      if (Array.isArray(x.rem.t)) [0, 1].forEach(function (i) { if (typeof x.rem.t[i] === 'string' && /^([01]\d|2[0-3]):[0-5]\d$/.test(x.rem.t[i])) b.rem.t[i] = x.rem.t[i]; });
+    }
     Object.keys(b.days).forEach(function (k) {                      // drop anything that is not a proper day record
       var day = b.days[k];
       if (!day || typeof day !== 'object' || Array.isArray(day)) { delete b.days[k]; return; }
@@ -121,6 +159,7 @@
   function save() {
     S.t = Date.now();
     try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { storageOK = false; }
+    snapSoon();
     if (!persisted) {                                   // ask the browser not to clear our data
       persisted = true;
       try { if (navigator.storage && navigator.storage.persist) navigator.storage.persist(); } catch (e) {}
@@ -237,6 +276,7 @@
     rollDay();
     if (!S.lang) { viewLang(); return; }
     applyLang();
+    if (!S.name) { viewName(); return; }
     var id = currentId();
     var it = id && getItem(id);
     if (it) viewCounter(it); else viewHome();
@@ -263,13 +303,40 @@
   }
   function pickLang(l) { S.lang = l; save(); applyLang(); route(); }
 
+  /* ---------------- second screen: name ---------------- */
+  function viewName() {
+    var t = L();
+    $app.textContent = '';
+    var inp = h('input', { class: 'field namefield', type: 'text', maxlength: '40', autocomplete: 'given-name', 'aria-label': t.nameLbl, placeholder: t.yourName, dir: 'auto' });
+    function submit() {
+      var n = inp.value.replace(/\s+/g, ' ').trim();
+      if (!n) { inp.focus(); return; }
+      S.name = n.slice(0, 40); save();
+      route();                                              // show the home screen at once; the permission question appears over it
+      if (notifSupported() && Notification.permission === 'default') askPerm(function () { if (!R && !openSheets.length && !currentId()) route(); });
+    }
+    inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); submit(); } });
+    $app.appendChild(h('div', { class: 'screen' },
+      h('div', { class: 'choose' },
+        h('h1', { text: t.nameAsk }),
+        inp,
+        h('p', { class: 'muted center', text: t.nameWhy }),
+        h('button', { class: 'big', type: 'button', text: t.cont, onclick: submit }))));
+    setTimeout(function () { try { inp.focus(); } catch (e) {} }, 50);
+  }
+
   /* ---------------- home ---------------- */
   function viewHome() {
     var t = L();
     $app.textContent = '';
     var list = h('div', { class: 'list' });
     // storage warning, install help
+    var goals = goalItems(), pend = goals.filter(function (g) { return !peek(g.id).done; });
+    list.appendChild(h('div', { class: 'greet' },
+      h('div', { class: 'hi', text: t.salam + (S.lang === 'ur' ? '، ' : ', ') + S.name }),
+      h('div', { class: 'muted', text: !goals.length ? t.noGoals : !pend.length ? t.allDone : t.goalsDone(goals.length - pend.length, goals.length) })));
     if (!storageOK) list.appendChild(h('div', { class: 'banner', text: t.saveWarn }));
+    if (notifSupported() && Notification.permission === 'default' && S.rem.on && !S.dismissRem) list.appendChild(remBanner());
     if (!isStandalone() && !S.dismissInstall) list.appendChild(installBanner());
     var shown = allItems().filter(function (it) { return !S.hidden[it.id]; });
     if (!shown.length) list.appendChild(h('p', { class: 'muted', text: t.nothing }));
@@ -289,7 +356,7 @@
     list.appendChild(h('button', { class: 'card add', type: 'button', text: t.addOwn, onclick: addOwnSheet }));
     $app.appendChild(h('div', { class: 'screen' },
       h('div', { class: 'bar-top' },
-        h('span', { class: 'sp' }),
+        h('button', { class: 'ibtn', type: 'button', 'aria-label': t.reminders, onclick: remindersSheet }, svg(ICON.bell)),
         h('h1', { text: t.appName }),
         h('button', { class: 'ibtn', type: 'button', 'aria-label': t.settings, onclick: settingsSheet }, svg(ICON.gear))),
       list));
@@ -428,7 +495,7 @@
     save(); update(it);
     R.count.classList.remove('bump'); void R.count.offsetWidth; R.count.classList.add('bump');
     R.reset.className = 'sbtn'; R.reset.textContent = L().reset; armed = false;
-    if (finished) { buzz([60, 80, 60, 80, 120]); toast(L().reached); } else buzz(12);
+    if (finished) { buzz([60, 80, 60, 80, 120]); toast(L().reached2(S.name)); } else buzz(12);
   }
   function undo(id) {
     var it = getItem(id), r = rec(id);
@@ -459,7 +526,7 @@
   document.addEventListener('visibilitychange', function () {
     if (!S || !S.lang) return;
     if (document.visibilityState === 'visible') {
-      var k = dayKey(); rollDay();
+      var k = dayKey(); rollDay(); checkReminders();
       if (R) { var it = getItem(currentId()); if (it) { update(it); wake(); } }
       else if (!openSheets.length) route();
     } else unwake();
@@ -592,7 +659,12 @@
       wcb.addEventListener('change', function () { S.showWatch = wcb.checked; save(); });
       p.appendChild(h('div', { class: 'toggle' }, h('label', { for: 'sh-watch', text: t.showWatch }), wcb));
       // reminder tip
-      p.appendChild(h('p', { class: 'muted', text: t.alarmTip }));
+      p.appendChild(h('button', { class: 'pbtn ghost', type: 'button', text: t.reminders, onclick: remindersSheet }));
+      p.appendChild(h('h3', { text: t.nameLbl }));
+      var nm = h('input', { class: 'field', type: 'text', maxlength: '40', 'aria-label': t.nameLbl, dir: 'auto' });
+      nm.value = S.name;
+      nm.addEventListener('change', function () { var n = nm.value.replace(/\s+/g, ' ').trim().slice(0, 40); if (n) { S.name = n; save(); } else nm.value = S.name; });
+      p.appendChild(nm);
       // install help
       if (!isStandalone()) {
         p.appendChild(h('h3', { text: t.install }));
@@ -615,7 +687,7 @@
         var obj; try { obj = JSON.parse(ta.value); } catch (e) { obj = null; }
         if (!obj || obj.v !== 1 || !obj.days || typeof obj.days !== 'object' || Array.isArray(obj.days)) { toast(t.badBackup); return; }
         if (!armedRestore) { armedRestore = true; rs.textContent = t.restoreSure; return; }
-        var keepLang = S.lang; S = norm(obj); S.lang = S.lang || keepLang; save(); toast(t.restored); close(); applyLang(); route();
+        var keepLang = S.lang, keepName = S.name; S = norm(obj); S.lang = S.lang || keepLang; S.name = S.name || keepName; save(); toast(t.restored); close(); applyLang(); route();
       } });
       p.appendChild(h('div', { class: 'seg' }, cp, rs));
       p.appendChild(h('p', { class: 'muted', text: (storageOK ? t.saved : t.saveWarn) + ' · v' + VERSION }));
@@ -623,9 +695,172 @@
     }, function () { route(); });
   }
 
+  /* ---------------- goals and reminders ---------------- */
+  // Goals = the visible items that were counted in the last 14 days.
+  function goalItems() {
+    var lim = Date.now() - 14 * 864e5, used = {};
+    Object.keys(S.days).forEach(function (k) {
+      if (parseKey(k) < lim - 864e5) return;
+      Object.keys(S.days[k]).forEach(function (id) { if (S.days[k][id].c > 0) used[id] = true; });
+    });
+    return allItems().filter(function (it) { return used[it.id] && !S.hidden[it.id]; });
+  }
+  function messageNow() {
+    var t = L(), goals = goalItems(), pend = goals.filter(function (g) { return !peek(g.id).done; });
+    var body;
+    if (!goals.length) body = S.name + (S.lang === 'ur' ? '، ' : ', ') + t.remAsk;
+    else if (!pend.length) body = S.name + (S.lang === 'ur' ? '، ' : ', ') + t.remAllDone;
+    else {
+      var parts = pend.slice(0, 3).map(function (g) { return titleOf(g) + ' (' + peek(g.id).c + '/' + target(g.id) + ')'; });
+      body = S.name + (S.lang === 'ur' ? '، ' : ', ') + t.remStill + ': ' + parts.join(S.lang === 'ur' ? '، ' : ', ') + (pend.length > 3 ? ' +' + (pend.length - 3) + ' ' + t.remMore : '');
+    }
+    return { title: t.appName, body: body, pending: pend.length, goals: goals.length, generic: S.name + (S.lang === 'ur' ? '، ' : ', ') + t.remAsk };
+  }
+  function toMin(hm) { var p = String(hm).split(':'); return (+p[0]) * 60 + (+p[1]); }
+
+  function notifSupported() { return 'Notification' in window && 'serviceWorker' in navigator && /^https?:$/.test(location.protocol); }
+  function askPerm(cb) {
+    var done = false;
+    function fin(p) { if (done) return; done = true; if (cb) cb(p); if (p === 'granted') registerBackground(); }
+    try { var r = Notification.requestPermission(fin); if (r && r.then) r.then(fin, function () { fin('denied'); }); } catch (e) { fin('denied'); }
+  }
+  function notify(title, body, tag) {
+    var o = { body: body, icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: tag || 'wird', lang: S.lang === 'ur' ? 'ur' : 'en', dir: S.lang === 'ur' ? 'rtl' : 'ltr' };
+    navigator.serviceWorker.ready.then(function (reg) { return reg.showNotification(title, o); })
+      .catch(function () { try { new Notification(title, o); } catch (e) {} });
+  }
+
+  // small shared store (the service worker reads it too)
+  function kv(mode, fn) {
+    return new Promise(function (res) {
+      try {
+        var rq = indexedDB.open('mera-wird', 1);
+        rq.onupgradeneeded = function () { rq.result.createObjectStore('kv'); };
+        rq.onerror = function () { res(null); };
+        rq.onsuccess = function () {
+          try { var tx = rq.result.transaction('kv', mode); fn(tx.objectStore('kv'), res); tx.oncomplete = function () { rq.result.close(); }; } catch (e) { res(null); }
+        };
+      } catch (e) { res(null); }
+    });
+  }
+  function kvGet(k) { return kv('readonly', function (st, res) { var g = st.get(k); g.onsuccess = function () { res(g.result || null); }; g.onerror = function () { res(null); }; }); }
+  function kvSet(k, v) { return kv('readwrite', function (st, res) { var q = st.put(v, k); q.onsuccess = function () { res(true); }; q.onerror = function () { res(null); }; }); }
+  var snapTimer = null;
+  function snapSoon() {                                    // keep a copy for the background check
+    clearTimeout(snapTimer);
+    snapTimer = setTimeout(function () {
+      if (!S || !S.name || !S.lang) return;
+      var m = messageNow();
+      kvSet('snap', { day: dayKey(), on: !!S.rem.on, t: S.rem.t, title: m.title, body: m.body, generic: m.generic, pending: m.pending, goals: m.goals });
+    }, 400);
+  }
+  function registerBackground() {                          // best effort, only some Android phones support it
+    try {
+      navigator.serviceWorker.ready.then(function (reg) {
+        if (reg.periodicSync && S.rem.on) reg.periodicSync.register('wird-check', { minInterval: 4 * 3600 * 1000 }).catch(function () {});
+      }).catch(function () {});
+    } catch (e) {}
+  }
+
+  // runs while the app is open
+  function checkReminders() {
+    if (!S || !S.lang || !S.name || !S.rem.on) return;
+    var now = new Date(), nm = now.getHours() * 60 + now.getMinutes(), today = dayKey();
+    kvGet('last').then(function (last) {
+      last = last || {};
+      var idx = -1;
+      [0, 1].forEach(function (i) { if (toMin(S.rem.t[i]) <= nm && (idx < 0 || toMin(S.rem.t[i]) > toMin(S.rem.t[idx]))) idx = i; });
+      if (idx < 0) return;
+      var fire = last[idx] !== today;
+      [0, 1].forEach(function (i) { if (toMin(S.rem.t[i]) <= nm) last[i] = today; });
+      kvSet('last', last);
+      if (!fire || nm - toMin(S.rem.t[idx]) > 60) return;   // opened late: stay quiet, the home screen shows progress
+      var m = messageNow();
+      if (m.goals && !m.pending) return;                    // everything done: no nagging
+      if (notifSupported() && Notification.permission === 'granted') notify(m.title, m.body, 'wird-' + today + '-' + idx);
+      else toast(m.body);
+    });
+  }
+  setInterval(function () { if (document.visibilityState === 'visible') checkReminders(); }, 30000);
+
+  function remBanner() {
+    var t = L(), box = h('div', { class: 'banner' }, h('div', { text: t.remBanner }));
+    box.appendChild(h('div', { class: 'btns' },
+      h('button', { class: 'pbtn', type: 'button', text: t.remBannerBtn, onclick: function () { askPerm(function () { route(); }); } }),
+      h('button', { class: 'pbtn ghost', type: 'button', text: t.notNow, onclick: function () { S.dismissRem = true; save(); route(); } })));
+    return box;
+  }
+
+  function icsText() {
+    var t = L(), d = new Date(), ymd = d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate());
+    var stamp = new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d+/, '');
+    function esc(x) { return String(x).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\r?\n/g, '\\n'); }
+    var out = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Mera Wird//EN', 'CALSCALE:GREGORIAN'];
+    [0, 1].forEach(function (i) {
+      var hm = S.rem.t[i].replace(':', ''), e = new Date(2000, 0, 1, +S.rem.t[i].slice(0, 2), +S.rem.t[i].slice(3) + 15), hm2 = pad(e.getHours()) + pad(e.getMinutes());
+      out.push('BEGIN:VEVENT', 'UID:mera-wird-' + i + '-' + ymd + '@mera-wird', 'DTSTAMP:' + stamp,
+        'DTSTART:' + ymd + 'T' + hm + '00', 'DTEND:' + ymd + 'T' + hm2 + '00', 'RRULE:FREQ=DAILY',
+        'SUMMARY:' + esc(t.calTitle), 'DESCRIPTION:' + esc(S.name + ': ' + t.remAsk),
+        'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:' + esc(t.calTitle), 'TRIGGER:PT0S', 'END:VALARM', 'END:VEVENT');
+    });
+    out.push('END:VCALENDAR');
+    return out.join('\r\n') + '\r\n';
+  }
+  function downloadIcs() {
+    try {
+      var url = URL.createObjectURL(new Blob([icsText()], { type: 'text/calendar' }));
+      var a = h('a', { href: url, download: 'mera-wird-reminders.ics' });
+      document.body.appendChild(a); a.click(); a.parentNode.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 20000);
+      toast(L().remCalDone);
+    } catch (e) {}
+  }
+
+  function remindersSheet() {
+    sheet(function (p, close) {
+      function paint() {
+        var t = L();
+        p.textContent = '';
+        p.appendChild(h('h2', { text: t.remTitle }));
+        p.appendChild(h('p', { class: 'muted', text: t.remExplain }));
+        var cb = h('input', { type: 'checkbox', id: 'rem-on' });
+        cb.checked = !!S.rem.on;
+        cb.addEventListener('change', function () { S.rem.on = cb.checked; save(); if (cb.checked) registerBackground(); });
+        p.appendChild(h('div', { class: 'toggle' }, h('label', { for: 'rem-on', text: t.remOn }), cb));
+        [[0, t.remFirst], [1, t.remSecond]].forEach(function (x) {
+          var inp = h('input', { class: 'field time-in', type: 'time', id: 'rem-t' + x[0], dir: 'ltr', 'aria-label': x[1] });
+          inp.value = S.rem.t[x[0]];
+          inp.addEventListener('change', function () {
+            if (!/^([01]\d|2[0-3]):[0-5]\d$/.test(inp.value)) { inp.value = S.rem.t[x[0]]; return; }
+            S.rem.t[x[0]] = inp.value; save();
+            kvGet('last').then(function (l) { l = l || {}; delete l[x[0]]; kvSet('last', l); });
+          });
+          p.appendChild(h('div', { class: 'toggle' }, h('label', { for: 'rem-t' + x[0], text: x[1] }), inp));
+        });
+        if (!notifSupported()) p.appendChild(h('p', { class: 'note', text: isIos() && !isStandalone() ? t.remNeedInstall : t.remNoSupport }));
+        else if (Notification.permission === 'default') p.appendChild(h('button', { class: 'pbtn', type: 'button', text: t.remAllow, onclick: function () { askPerm(paint); } }));
+        else if (Notification.permission === 'denied') p.appendChild(h('p', { class: 'note', text: t.remDenied }));
+        else {
+          p.appendChild(h('p', { class: 'muted', text: '✓ ' + t.remGranted }));
+          p.appendChild(h('button', { class: 'pbtn ghost', type: 'button', text: t.remTest, onclick: function () { notify(t.appName, S.name + (S.lang === 'ur' ? '، ' : ', ') + t.remTestBody, 'wird-test'); } }));
+        }
+        p.appendChild(h('p', { class: 'muted', text: t.remHonest }));
+        p.appendChild(h('button', { class: 'pbtn ghost', type: 'button', text: t.remCal, onclick: downloadIcs }));
+        p.appendChild(closeBtn(close));
+      }
+      paint();
+    });
+  }
+
   /* ---------------- start ---------------- */
   S = load();
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+    var hadController = !!navigator.serviceWorker.controller, reloaded = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {   // a new version took over: refresh quietly if nothing is in progress
+      if (!hadController || reloaded) { hadController = true; return; }
+      if (R || openSheets.length || currentId()) return;
+      reloaded = true; location.reload();
+    });
     navigator.serviceWorker.register('sw.js').then(function (reg) {
       reg.addEventListener('updatefound', function () {
         var nw = reg.installing;
@@ -636,4 +871,5 @@
     }).catch(function () {});
   }
   route();
+  checkReminders(); snapSoon(); if (notifSupported() && Notification.permission === 'granted') registerBackground();
 })();

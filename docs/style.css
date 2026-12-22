@@ -148,3 +148,12 @@ html[lang="ur"] .chip{line-height:2;padding-block:8px;min-height:50px}
 
 .lbl:empty{display:none}
 .chips{padding-bottom:0}
+
+/* name, greeting, reminders */
+.namefield{max-width:360px;font-size:1.3rem;text-align:center;min-height:60px}
+.center{text-align:center;max-width:360px;margin:0}
+.greet{padding:2px 4px 4px}
+.greet .hi{font-size:1.35rem;font-weight:700;overflow-wrap:anywhere}
+.note{background:var(--accent-soft);border-radius:12px;padding:10px 12px;font-size:.9rem;line-height:1.7}
+.time-in{width:auto;min-width:9.5ch;min-height:52px;text-align:center}
+html[lang="ur"] .greet{padding-top:12px}
