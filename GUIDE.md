@@ -45,3 +45,6 @@ Change the files, then in `docs/sw.js` change the cache name (for example `mera-
 - Quran text and Urdu/English translations come from the `quran-json` package (CC BY 4.0).
 - Fonts: Amiri (Arabic) and Noto Nastaliq Urdu, bundled so the app works offline.
 - No tracking, no analytics, nothing sent anywhere.
+
+## 7. Version numbers
+Each update is saved as the next tag (v1, v2, v3 ...) and listed in `CHANGELOG.md`. Settings in the app shows the number.

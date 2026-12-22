@@ -3,7 +3,7 @@
   'use strict';
   var D = window.WIRD_DATA;
   var KEY = 'mera-wird-v1';
-  var VERSION = '1.0';
+  var VERSION = '2';
   var $app = document.getElementById('app');
   var $toast = document.getElementById('toast');
 
