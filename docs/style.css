@@ -157,3 +157,4 @@ html[lang="ur"] .chip{line-height:2;padding-block:8px;min-height:50px}
 .note{background:var(--accent-soft);border-radius:12px;padding:10px 12px;font-size:.9rem;line-height:1.7}
 .time-in{width:auto;min-width:9.5ch;min-height:52px;text-align:center}
 html[lang="ur"] .greet{padding-top:12px}
+.eyebtn{width:48px;height:48px;margin-inline-start:auto}

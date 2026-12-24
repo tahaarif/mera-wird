@@ -3,7 +3,7 @@
   'use strict';
   var D = window.WIRD_DATA;
   var KEY = 'mera-wird-v1';
-  var VERSION = '2';
+  var VERSION = '3';
   var $app = document.getElementById('app');
   var $toast = document.getElementById('toast');
 
@@ -43,7 +43,8 @@
       remCal: 'Add to phone calendar', remCalDone: 'File saved. Open it to add the reminders.',
       remBanner: 'Turn on reminders to check your goal twice a day', remBannerBtn: 'Turn on', remTestBody: 'This is a test. Reminders are working.',
       remStill: 'still to do today', remMore: 'more', remAllDone: 'all your goals are done today. MashaAllah!', remAsk: 'have you done your wird today?',
-      calTitle: 'My Daily Wird: check your goal', reminders: 'Reminders'
+      calTitle: 'My Daily Wird: check your goal', reminders: 'Reminders',
+      hideCount: 'Hide the count', showCount: 'Show the count', hideCountSet: 'Hide the count while counting'
     },
     ur: {
       appName: 'میرا ورد', today: 'آج', reached: 'آج کا ہدف پورا ہوا', tap: 'گنیں', undo: 'ایک کم', reset: 'صفر',
@@ -79,7 +80,8 @@
       remCal: 'فون کے کیلنڈر میں شامل کریں', remCalDone: 'فائل محفوظ ہو گئی۔ یاد دہانیاں شامل کرنے کے لیے اسے کھولیں۔',
       remBanner: 'دن میں دو بار ہدف کی یاد دہانی کے لیے اطلاعات آن کریں', remBannerBtn: 'آن کریں', remTestBody: 'یہ آزمائش ہے۔ یاد دہانی چل رہی ہے۔',
       remStill: 'آج باقی ہے', remMore: 'مزید', remAllDone: 'آج کے تمام اہداف مکمل ہو گئے۔ ماشاءاللہ!', remAsk: 'کیا آج آپ نے اپنا ورد کر لیا؟',
-      calTitle: 'میرا ورد: اپنا ہدف دیکھیں', reminders: 'یاد دہانی'
+      calTitle: 'میرا ورد: اپنا ہدف دیکھیں', reminders: 'یاد دہانی',
+      hideCount: 'گنتی چھپائیں', showCount: 'گنتی دکھائیں', hideCountSet: 'گنتی کرتے وقت گنتی چھپائیں'
     }
   };
 
@@ -113,6 +115,8 @@
     back: '<path d="M15 5l-7 7 7 7"/>', gear: '<circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/>',
     trophy: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0zM17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>',
     check: '<path d="M5 13l4 4L19 7"/>',
+    eye: '<path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/>',
+    eyeOff: '<path d="M3 3l18 18M10.6 5.1A10 10 0 0 1 12 5c6.4 0 10 7 10 7a17 17 0 0 1-3.2 4.2M6.6 6.6C3.7 8.4 2 12 2 12s3.6 7 10 7c1.5 0 2.8-.3 4-.8M9.9 9.9a3 3 0 0 0 4.2 4.2"/>',
     bell: '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.9 1.9 0 0 0 3.4 0"/>'
   };
   var FLAME = '<path d="M12 2c1 3.5 4.5 5.5 4.5 10a4.5 4.5 0 0 1-9 0c0-1.7.7-3 1.6-4C9.6 9 11 9 11 7c0-1.8.3-3.4 1-5z"/>';
@@ -121,7 +125,7 @@
   var S = null, storageOK = true;
   function pad(n) { return n < 10 ? '0' + n : '' + n; }
   function dayKey(d) { d = d || new Date(); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); }
-  function blank() { return { v: 1, lang: null, name: '', rem: { on: true, t: ['13:00', '20:00'] }, dismissRem: false, hidden: {}, targets: {}, days: {}, timers: {}, rounds: [], custom: [], dismissInstall: false, showWatch: false, t: 0 }; }
+  function blank() { return { v: 1, lang: null, name: '', rem: { on: true, t: ['13:00', '20:00'] }, dismissRem: false, hidden: {}, targets: {}, days: {}, timers: {}, rounds: [], custom: [], dismissInstall: false, showWatch: false, hideCount: false, t: 0 }; }
   function norm(x) {
     var b = blank();
     if (!x || typeof x !== 'object') return b;
@@ -129,7 +133,7 @@
     ['hidden', 'targets', 'days', 'timers'].forEach(function (k) { if (x[k] && typeof x[k] === 'object' && !Array.isArray(x[k])) b[k] = x[k]; });
     b.rounds = Array.isArray(x.rounds) ? x.rounds.filter(function (r) { return r && typeof r.ms === 'number' && r.id; }).slice(-300) : [];
     b.custom = Array.isArray(x.custom) ? x.custom.filter(function (c) { return c && c.id && typeof c.name === 'string'; }) : [];
-    b.dismissInstall = !!x.dismissInstall; b.showWatch = !!x.showWatch; b.dismissRem = !!x.dismissRem;
+    b.dismissInstall = !!x.dismissInstall; b.showWatch = !!x.showWatch; b.hideCount = !!x.hideCount; b.dismissRem = !!x.dismissRem;
     b.name = typeof x.name === 'string' ? x.name.replace(/\s+/g, ' ').trim().slice(0, 40) : '';
     if (x.rem && typeof x.rem === 'object') {
       b.rem.on = x.rem.on !== false;
@@ -422,6 +426,8 @@
     R.wl = h('span', { class: 'lbl' });
     R.wbtn = h('button', { class: 'wbtn', type: 'button', onclick: function () { toggleWatch(id); } });
     R.fill = h('i');
+    R.pbar = h('div', { class: 'pbar', 'aria-hidden': 'true' }, R.fill);
+    R.eye = h('button', { class: 'ibtn eyebtn', type: 'button', onclick: function () { S.hideCount = !S.hideCount; save(); update(it); } });
     R.state = h('span', { class: 'lbl' });
     R.count = h('span', { class: 'count', role: 'status', 'aria-live': 'polite', text: '0' });
     R.tg = h('button', { class: 'tg', type: 'button', 'aria-label': t.target, onclick: function () { targetSheet(it); } });
@@ -439,10 +445,10 @@
       chips, R.reader,
       h('section', { class: 'dock' }, h('div', { class: 'dock-in' },
         S.showWatch ? h('div', { class: 'watch' }, h('div', null, R.wl, R.time), R.wbtn) : null,
-        h('div', { class: 'pbar', 'aria-hidden': 'true' }, R.fill),
+        R.pbar,
         h('div', { class: 'main' },
           h('div', { class: 'readout' }, R.state,
-            h('div', { class: 'big-n' }, R.count, R.tg),
+            h('div', { class: 'big-n' }, R.count, R.tg, R.eye),
             h('div', { class: 'small' }, R.undo, R.reset)),
           R.tap)))));
     update(it); fit(); wake();
@@ -451,11 +457,16 @@
   function update(it) {
     if (!R) return;
     var t = L(), id = it.id, r = peek(id), tg = target(id), w = tm(id), run = !!(w && w.run);
-    R.count.textContent = r.c;
+    var hid = !!S.hideCount;                                 // hidden: no number, no bar, no label, but every tap still counts
+    R.count.textContent = hid ? '\u2022\u2022\u2022' : r.c;
+    R.count.setAttribute('aria-live', hid ? 'off' : 'polite');
     R.tg.textContent = '/ ' + tg;
     R.fill.style.width = Math.min(100, r.c / tg * 100) + '%';
-    R.state.textContent = r.done ? t.reached : '';
-    R.state.className = 'lbl' + (r.done ? ' donebar' : '');
+    R.pbar.style.visibility = hid ? 'hidden' : '';
+    R.state.textContent = r.done && !hid ? t.reached : '';
+    R.state.className = 'lbl' + (r.done && !hid ? ' donebar' : '');
+    R.eye.textContent = ''; R.eye.appendChild(svg(hid ? ICON.eyeOff : ICON.eye));
+    R.eye.setAttribute('aria-label', hid ? t.showCount : t.hideCount); R.eye.setAttribute('aria-pressed', String(hid));
     R.undo.disabled = r.c === 0;
     var st = streakNow(id);
     R.streak.style.display = st > 0 ? '' : 'none';
@@ -493,7 +504,7 @@
       finishRound(id);
     }
     save(); update(it);
-    R.count.classList.remove('bump'); void R.count.offsetWidth; R.count.classList.add('bump');
+    if (!S.hideCount) { R.count.classList.remove('bump'); void R.count.offsetWidth; R.count.classList.add('bump'); }
     R.reset.className = 'sbtn'; R.reset.textContent = L().reset; armed = false;
     if (finished) { buzz([60, 80, 60, 80, 120]); toast(L().reached2(S.name)); } else buzz(12);
   }
@@ -658,6 +669,10 @@
       wcb.checked = !!S.showWatch;
       wcb.addEventListener('change', function () { S.showWatch = wcb.checked; save(); });
       p.appendChild(h('div', { class: 'toggle' }, h('label', { for: 'sh-watch', text: t.showWatch }), wcb));
+      var hcb = h('input', { type: 'checkbox', id: 'sh-hide' });
+      hcb.checked = !!S.hideCount;
+      hcb.addEventListener('change', function () { S.hideCount = hcb.checked; save(); });
+      p.appendChild(h('div', { class: 'toggle' }, h('label', { for: 'sh-hide', text: t.hideCountSet }), hcb));
       // reminder tip
       p.appendChild(h('button', { class: 'pbtn ghost', type: 'button', text: t.reminders, onclick: remindersSheet }));
       p.appendChild(h('h3', { text: t.nameLbl }));
